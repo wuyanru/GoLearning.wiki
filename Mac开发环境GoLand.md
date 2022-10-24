@@ -12,3 +12,24 @@ http://itcxy.xyz/114.html
 --来自百度网盘超级会员v5的分享
 
 # 3、Go环境设置
+
+1、初始化本地仓库
+
+<img width="959" alt="image" src="https://user-images.githubusercontent.com/19523161/197458281-30c0475a-f992-49be-aa19-0eb9d1e715eb.png">
+
+
+<img width="811" alt="image" src="https://user-images.githubusercontent.com/19523161/197458419-9a167c76-ffa3-4de1-89be-3c9ed7e01609.png">
+
+从git远程仓库拉取代码
+
+<img width="848" alt="image" src="https://user-images.githubusercontent.com/19523161/197458580-b662b7e5-11ec-4487-bb16-32016b0f4200.png">
+
+
+# 4、GoLand 插件添加
+
+
+
+
+
+
+
