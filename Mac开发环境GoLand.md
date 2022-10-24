@@ -28,6 +28,9 @@ http://itcxy.xyz/114.html
 # 4、GoLand 插件添加
 
 
+<img width="1202" alt="image" src="https://user-images.githubusercontent.com/19523161/197459352-996818a9-b737-4c47-a9ca-c71df964ae34.png">
+
+
 
 
 
