@@ -31,6 +31,17 @@ http://itcxy.xyz/114.html
 <img width="1202" alt="image" src="https://user-images.githubusercontent.com/19523161/197459352-996818a9-b737-4c47-a9ca-c71df964ae34.png">
 
 
+# 5、git安装
+
+mac 终端下，执行以下命令，即可安装brew：
+
+/bin/zsh -c "$(curl -fsSL https://gitee.com/cunkai/HomebrewCN/raw/master/Homebrew.sh)"
+
+
+brew install git
+
+git version
+
 
 
 
