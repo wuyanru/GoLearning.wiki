@@ -49,12 +49,16 @@ git version
 
 # 7、git SSH的设置
 
-``ssh-keygen -o -t rsa -C "your.email@example.com" -b 4096
+
+
+` ssh-keygen -o -t rsa -C "your.email@example.com" -b 4096
+
   cat ~/.ssh/id_rsa.pub
+
   pbcopy < ~/.ssh/id_rsa.pub
- 粘贴key到SSH Key设置
 
+  粘贴key到SSH Key设置
 
-``
+`
 
 
