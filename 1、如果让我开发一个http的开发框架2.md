@@ -8,4 +8,7 @@
 6. 由Controller把结果返回
 
 
+问题：
+为什么要有个一个dispather枢纽，
+
 
