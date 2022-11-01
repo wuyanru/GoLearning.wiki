@@ -62,3 +62,6 @@ git version
 `
 
 
+# 8、命令行杀掉进程
+
+![image](https://user-images.githubusercontent.com/19523161/199220094-011fefb4-d8cd-420e-8f6e-ea6a98a36d06.png)
