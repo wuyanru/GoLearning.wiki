@@ -40,5 +40,10 @@ POST和PUT的区别容易被简单地误认为“POST表示创建资源，PUT表
 
 .PUT("/query/auths/:api_id/:sql_id", r.openapiHXXX.GrantAppList)
 
-
+`{
+    "query_ids": [
+        "7163457520105948204"
+    ],
+    "app_id": "7163398861329990700"
+}`
 
